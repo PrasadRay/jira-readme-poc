@@ -1,0 +1,7 @@
+requests
+anthropic
+python-dotenv
+argparse
+python-docx
+pdf2image
+pillow
